@@ -1,4 +1,4 @@
-name: Deploy visualization to GitHub Pages
+name: Deploy visualizacao to GitHub Pages
 
 on:
   # Runs on pushes targeting the default branch (change to 'master' if needed)
@@ -33,7 +33,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           # Points directly to your subfolder
-          path: './visualization'
+          path: './visualizacao'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
