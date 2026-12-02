@@ -1,6 +1,31 @@
 # UMA ANÁLISE DE MEMES OFENSIVOS E DE CUNHO POLÍTICO NO CONTEXTO DA ELEIÇÃO BRASILEIRA DE 2022
 
-Dados em formato pronto para processamento (.csv) podem ser encontrados no diretório ```/dados```. Cada linha do arquivo ```dados/memeteca.csv``` corresponde a uma instância de meme rotulado. Os dados completos para visualização podem ser encontrados no seguinte link: [website](https://interfaces-ufscar.github.io/memes-ofensivos-2022/).
+Dados em formato de tabela pronto para processamento (.csv) podem ser encontrados no diretório ```/dados```. Cada linha dos arquivos ```dados/memeteca.csv``` e ```dados/dados_refinados.csv``` corresponde a uma instância de meme rotulado. ```dados/dados_refinados.csv``` possui alguns campos adicionais resultantes de análise com base em contexto linguístico e sociopoítico. Os dados completos para visualização podem ser encontrados no seguinte link: [website](https://interfaces-ufscar.github.io/memes-ofensivos-2022/).
+
+Ambos os arquivos contém as seguintes colunas:
+
+| Coluna                                         | Definição                                                                                           | Tipo                         |
+|------------------------------------------------|-----------------------------------------------------------------------------------------------------|-----------------------------:|
+| ID_MEME                                        | Nome da checagem (atribuído pela agência)                                                           | string                       |
+| URL                                            | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
+| ENTIDADE NOMEADA                               | Veracidade da notícia checada (Falsa, Verdadeira, Parcialmente verdadeira, etc.), segundo a agência | string                       |
+
+```dados/memeteca.csv``` também contem as seguintes colunas:
+
+| Coluna                                         | Definição                                                                                           | Tipo                         |
+|------------------------------------------------|-----------------------------------------------------------------------------------------------------|-----------------------------:|
+| Rótulo                                         | Nome da checagem (atribuído pela agência)                                                           | string                       |
+| CONTEXTO                                       | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
+
+
+```dados/dados_refinados.csv``` também contem as seguintes colunas:
+
+| Coluna                                         | Definição                                                                                           | Tipo                         |
+|------------------------------------------------|-----------------------------------------------------------------------------------------------------|-----------------------------:|
+| Taxonomia                                      | Nome da checagem (atribuído pela agência)                                                           | string                       |
+| Espectro Político                              | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
+| Adendos                                        | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
+| Recorrências                                   | Data (mês/dia/ano) em que foi realizada a checagem                                                  | number                       |
 
 # Visualização
 
