@@ -2,6 +2,8 @@
 
 Dados em formato de tabela pronto para processamento (.csv) podem ser encontrados no diretório ```/dados```. Cada linha dos arquivos ```dados/memeteca.csv``` e ```dados/dados_refinados.csv``` corresponde a uma instância de meme rotulado. ```dados/dados_refinados.csv``` possui alguns campos adicionais resultantes de análise com base em contexto linguístico e sociopoítico. Os dados completos para visualização podem ser encontrados no seguinte link: [website](https://interfaces-ufscar.github.io/memes-ofensivos-2022/).
 
+# Dados
+
 Ambos os arquivos contém as seguintes colunas:
 
 | Coluna                                         | Definição                                                                                           | Tipo                         |
@@ -10,6 +12,8 @@ Ambos os arquivos contém as seguintes colunas:
 | URL                                            | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
 | ENTIDADE NOMEADA                               | Veracidade da notícia checada (Falsa, Verdadeira, Parcialmente verdadeira, etc.), segundo a agência | string                       |
 
+<br>
+
 ```dados/memeteca.csv``` também contem as seguintes colunas:
 
 | Coluna                                         | Definição                                                                                           | Tipo                         |
@@ -17,6 +21,7 @@ Ambos os arquivos contém as seguintes colunas:
 | Rótulo                                         | Nome da checagem (atribuído pela agência)                                                           | string                       |
 | CONTEXTO                                       | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
 
+<br>
 
 ```dados/dados_refinados.csv``` também contem as seguintes colunas:
 
@@ -26,6 +31,8 @@ Ambos os arquivos contém as seguintes colunas:
 | Espectro Político                              | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
 | Adendos                                        | Data (mês/dia/ano) em que foi realizada a checagem                                                  | string                       |
 | Recorrências                                   | Data (mês/dia/ano) em que foi realizada a checagem                                                  | number                       |
+
+<br>
 
 # Visualização
 
