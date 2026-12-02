@@ -8,9 +8,9 @@ Ambos os arquivos contém as seguintes colunas:
 
 | Coluna                                         | Definição                                                                                           | Tipo                         |
 |------------------------------------------------|-----------------------------------------------------------------------------------------------------|-----------------------------:|
-| ID_MEME                                        | Identificador do meme usado para relacionar registros entre os arquivos. No CSV refinado, o cabeçalho é `ID_Meme`. | string                       |
+| ID_MEME                                        | Identificador do meme usado para relacionar registros entre os arquivos.                            | string                       |
 | URL                                            | Endereço direto da imagem do meme, hospedada no serviço de mídia do Twitter.                        | string                       |
-| ENTIDADE NOMEADA                               | Entidades identificadas no meme, como pessoas, grupos, instituições, personagens ou símbolos. O campo pode conter mais de uma entidade. No CSV refinado, o cabeçalho é `Entidade Nomeada`. | string                       |
+| ENTIDADE NOMEADA                               | Entidades identificadas no meme, como pessoas, grupos, instituições, personagens ou símbolos. O campo pode conter mais de uma entidade. | string                       |
 
 <br>
 
@@ -18,7 +18,7 @@ Ambos os arquivos contém as seguintes colunas:
 
 | Coluna                                         | Definição                                                                                           | Tipo                         |
 |------------------------------------------------|-----------------------------------------------------------------------------------------------------|-----------------------------:|
-| Rótulo                                         | Classificação atribuída ao item na Memeteca. Os valores são `Ofensivo`, `Não ofensivo` e `Não é meme`. | string                       |
+| Rótulo                                         | Classificação atribuída ao item na Memeteca. Os valores são `Ofensivo`, `Não ofensivo` e `Não é meme`. | string                    |
 | CONTEXTO                                       | Descrição do conteúdo do meme e das referências que ajudam a interpretá-lo, como eventos, personagens ou elementos do contexto político e cultural. | string                       |
 
 <br>
@@ -30,7 +30,7 @@ Ambos os arquivos contém as seguintes colunas:
 | Taxonomia                                      | Categoria principal atribuída ao meme na análise refinada, como `Piada personagem`, `Lugar comum` ou `Piadas situacionais`. | string                       |
 | Espectro Político                              | Posicionamento político atribuído ao meme na análise. Os valores são `Direita`, `Esquerda`, `Neutro` e `Não identificado`. | string                       |
 | Adendos                                        | Categoria complementar registrada na revisão taxonômica, quando aplicável. Os valores observados são `Moral`, `Fake news`, `Acusação` e `Violência`. | string                       |
-| Recorrências                                   | Contagem de ocorrências registrada para o meme na base refinada. Na versão atual do CSV, todos os registros têm valor `1`. | number                       |
+| Recorrências                                   | Contagem de ocorrências registrada para o meme na base refinada.                                    | number                       |
 
 <br>
 
